@@ -1,0 +1,16 @@
+
+
+.content{
+    // display: flex;
+    // gap: 3rem;
+    // margin-bottom: 3rem;
+
+    .picture{
+       display: flex;
+       flex-direction: row;
+       margin-top: 3rem;
+       gap: 1rem;
+       flex-wrap: wrap;
+       justify-content: center;
+    }
+}
